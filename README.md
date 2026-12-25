@@ -67,6 +67,6 @@ Select an experiment from the menu to execute it.
 
 ## Author
 
-ARUNKUMAR
+MAHANTESH SHIVANAND MADIWAL
 
 MCA Student | Python & Quantum Computing Learner
